@@ -42,7 +42,7 @@ ohos_shared_library("liblz4_shared") {
   ]
   if (!is_mac && !is_mingw)
   {
-    version_script = "liblz4_shared.map":
+    version_script = "liblz4_shared.map"
   }
   branch_protector_ret = "pac_ret"
   public_configs = [ ":lz4_config" ]
