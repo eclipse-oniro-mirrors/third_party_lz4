@@ -1,0 +1,6 @@
+{
+  global:
+    *LZ4*;
+  local:
+    *;
+};
