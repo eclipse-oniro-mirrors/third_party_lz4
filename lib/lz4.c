@@ -1995,7 +1995,7 @@ read_variable_length(const BYTE** ip, const BYTE* ilimit,
     }
     if (likely(s != 255)) return length;
     do {
-        if (unlikely((*ip) > ilimit)) {    /* read limit reached */
+        if (unlikely((*ip) >= ilimit)) {    /* read limit reached */
             return rvl_error;
         }
         s = **ip;
